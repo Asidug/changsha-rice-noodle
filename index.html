@@ -9,13 +9,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body id="page-top">
 <header>
-    <nav aria-label="Main navigation">
+    <nav id="navigation" aria-label="Main navigation">
 
-        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-
-        <label for="menu-toggle" class="nav-toggle">MENU</label>
+        <a href="#navigation" class="nav-toggle">MENU</a>
+        <a href="#page-top" class="nav-dismiss">CLOSE</a>
 
         <div class="nav-left" id="navigation-left">
             <a href="#shop-panel" id="shop-button">SHOP</a>
@@ -29,45 +28,50 @@
         <div class="nav-right" id="navigation-right">
             <a href="#">Gift card</a>
             <a href="#">Reserve</a>
-            <button>Log In</button>
+            <button type="button" popovertarget="account-popover">Log In</button>
         </div>
 
     </nav>
 </header>
     <section class="shop-panel" id="shop-panel" aria-label="Shop">
-        <a href="#" class="shop-close">CLOSE ×</a>
+        <a href="#page-top" class="shop-close" aria-label="Close shop">CLOSE ×</a>
 
-    <div class="shop-menu">
+    <div class="shop-menu" role="navigation" aria-label="Shop categories">
         <div class="shop-menu-top">
-            <a href="#">CLASSIC</a>
-            <a href="#">ORGANIC</a>
-            <a href="#">SMALL BATCH</a>
-            <a href="#">BUILD YOUR OWN</a>
+            <a class="category-button" href="#shop-panel" aria-current="page">CLASSIC</a>
+            <a class="category-button" href="./organic.html">ORGANIC</a>
+            <a class="category-button" href="#">SMALL BATCH</a>
+            <a class="category-button" href="./build-your-own.html">BUILD YOUR OWN</a>
         </div>
-
         <div class="shop-menu-bottom">
-            <a href="#">SETS</a>
-            <a href="#">SHOP ALL</a>
+            <a class="category-button" href="#">SETS</a>
+            <a class="category-button" href="#">SHOP ALL</a>
         </div>
     </div>
 
 
+
+
     <div class="shop-products">
 
-        <a href="#" class="shop-product">
-            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533945/egg_noodle2.webp" alt="Classic rice noodles">
+        <a href="#breakfast" class="shop-product">
+            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533945/egg_noodle2.webp" alt="">
+            <span class="shop-product-name">Fried Egg &amp; Minced Pork</span>
         </a>
 
-        <a href="#" class="shop-product">
-            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533951/lajia_noodle1.webp" alt="Rice noodles">
+        <a href="#lunch" class="shop-product">
+            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533951/lajia_noodle1.webp" alt="">
+            <span class="shop-product-name">Chili-Fried Pork</span>
         </a>
 
-        <a href="#" class="shop-product">
-            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533952/niu_noodle2.webp" alt="Rice noodles">
+        <a href="#dinner" class="shop-product">
+            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533952/niu_noodle2.webp" alt="">
+            <span class="shop-product-name">Stir-Fried Beef</span>
         </a>
 
-        <a href="#" class="shop-product">
-            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533953/muer_noodle2.webp" alt="Rice noodles">
+        <a href="#late-night" class="shop-product">
+            <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533953/muer_noodle2.webp" alt="">
+            <span class="shop-product-name">Wood Ear &amp; Shredded Pork</span>
         </a>
 
     </div>
@@ -76,7 +80,7 @@
     <section class="hero">
 
     <p class="hero-question">
-        WHAT'S IN YOUR BOWL?
+        <a class="hero-question-link" href="#shop-panel">WHAT'S IN YOUR BOWL?</a>
     </p>
 
     <div class="hero-main">
@@ -107,13 +111,13 @@
     </p>
 
 </section>
-<section class="products-section">
+<section class="products-section" id="noodle-products" aria-label="Rice noodle packages" tabindex="-1">
 
     <div class="products-slider" tabindex="0" role="region" aria-label="Noodle products, scroll horizontally">
 
         <div class="products-track">
 
-            <a href="#product-1" class="product-item">
+            <div class="product-slot"><a href="#breakfast" class="product-item">
                 <div class="product-image">
                     <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533948/RICE_N1.webp" alt="Fried Egg & Minced Pork">
                 </div>
@@ -128,10 +132,10 @@
                     Golden fried egg with savory minced pork —<br>
                     crispy, rich and comforting.
                 </p>
-            </a>
+            </a></div>
 
 
-            <a href="#product-2" class="product-item">
+            <div class="product-slot"><a href="#lunch" class="product-item">
                 <div class="product-image">
                     <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533950/RICE_N_2.webp" alt="Chili Fried Pork">
                 </div>
@@ -146,10 +150,10 @@
                     Wok-fried pork and fresh chili — spicy, smoky and<br>
                     savory.
                 </p>
-            </a>
+            </a></div>
 
 
-            <a href="#product-3" class="product-item">
+            <div class="product-slot"><a href="#dinner" class="product-item">
                 <div class="product-image">
                     <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533952/RICE_N_3.webp" alt="Stir-Fried Beef">
                 </div>
@@ -164,10 +168,10 @@
                     Tender beef with chili — juicy, fiery and full of wok<br>
                     flavor.
                 </p>
-            </a>
+            </a></div>
 
 
-            <a href="#product-4" class="product-item">
+            <div class="product-slot"><a href="#late-night" class="product-item">
                 <div class="product-image">
                     <img src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533954/RICE_N_4.webp" alt="Wood Ear & Shredded Pork">
                 </div>
@@ -182,34 +186,37 @@
                     Crisp wood ear with tender pork — savory, light<br>
                     and satisfying.
                 </p>
-            </a>
+            </a></div>
 
         </div>
 
     </div>
 
 </section>
-<section class="testimonial-section">
+<section class="testimonial-section" aria-label="Customer reviews">
 
-    <input type="radio" name="testimonial" id="review-1" checked>
-    <input type="radio" name="testimonial" id="review-2">
-    <input type="radio" name="testimonial" id="review-3">
+    <input type="radio" name="testimonial" id="review-auto" aria-label="Autoplay reviews" checked>
+    <input type="checkbox" id="review-pause" aria-label="Pause automatic reviews">
+    <input type="checkbox" id="review-compose" aria-label="Open or close the review form" aria-controls="review-form">
+    <input type="radio" name="testimonial" id="review-1" aria-label="Show review 1">
+    <input type="radio" name="testimonial" id="review-2" aria-label="Show review 2">
+    <input type="radio" name="testimonial" id="review-3" aria-label="Show review 3">
 
-    <div class="testimonial-slides">
+    <div class="testimonial-slides" aria-live="off">
 
         <!-- REVIEW 1 -->
         <div class="testimonial-slide slide-1">
             <p class="testimonial-label">THE WORD ON THE NOODLE</p>
 
             <div class="testimonial-content">
-                <label class="testimonial-arrow" for="review-3" role="button" tabindex="0" aria-label="Previous review">←</label>
+                <label class="testimonial-arrow" for="review-3" aria-label="Previous review">←</label>
 
                 <p class="testimonial-quote">
                     “Every bowl is packed with classic Changsha flavor
                     that makes anything you eat better!”
                 </p>
 
-                <label class="testimonial-arrow" for="review-2" role="button" tabindex="0" aria-label="Next review">→</label>
+                <label class="testimonial-arrow" for="review-2" aria-label="Next review">→</label>
             </div>
 
             <p class="testimonial-author">Isa, GERMANY</p>
@@ -221,14 +228,14 @@
             <p class="testimonial-label">THE WORD ON THE NOODLE</p>
 
             <div class="testimonial-content">
-                <label class="testimonial-arrow" for="review-1" role="button" tabindex="0" aria-label="Previous review">←</label>
+                <label class="testimonial-arrow" for="review-1" aria-label="Previous review">←</label>
 
                 <p class="testimonial-quote">
                     “The savory spicy topping hits perfectly:
                     bold flavor without overpowering the rice noodle.”
                 </p>
 
-                <label class="testimonial-arrow" for="review-3" role="button" tabindex="0" aria-label="Next review">→</label>
+                <label class="testimonial-arrow" for="review-3" aria-label="Next review">→</label>
             </div>
 
             <p class="testimonial-author">Tommy, SPAIN</p>
@@ -240,14 +247,14 @@
             <p class="testimonial-label">THE WORD ON THE NOODLE</p>
 
             <div class="testimonial-content">
-                <label class="testimonial-arrow" for="review-2" role="button" tabindex="0" aria-label="Previous review">←</label>
+                <label class="testimonial-arrow" for="review-2" aria-label="Previous review">←</label>
 
                 <p class="testimonial-quote">
                     “Tastes just like the old street stall rice noodles
                     I grew up eating in Changsha.”
                 </p>
 
-                <label class="testimonial-arrow" for="review-1" role="button" tabindex="0" aria-label="Next review">→</label>
+                <label class="testimonial-arrow" for="review-1" aria-label="Next review">→</label>
             </div>
 
             <p class="testimonial-author">Zhou, JAPAN</p>
@@ -257,57 +264,92 @@
 
 
     <div class="testimonial-dots">
-        <label for="review-1" role="button" tabindex="0" aria-label="Show review 1"></label>
-        <label for="review-2" role="button" tabindex="0" aria-label="Show review 2"></label>
-        <label for="review-3" role="button" tabindex="0" aria-label="Show review 3"></label>
+        <label for="review-1" aria-label="Show review 1"></label>
+        <label for="review-2" aria-label="Show review 2"></label>
+        <label for="review-3" aria-label="Show review 3"></label>
     </div>
+    <div class="testimonial-controls">
+        <label for="review-auto">AUTO PLAY</label>
+        <label for="review-pause"><span class="review-pause-text">PAUSE</span><span class="review-resume-text">RESUME</span></label>
+        <label class="review-open" for="review-compose">LEAVE A REVIEW</label>
+    </div>
+
+    <form class="review-form" id="review-form" aria-label="Leave a review" aria-describedby="review-prototype-note">
+        <div class="review-form-heading">
+            <time datetime="2026-12-02">DECEMBER 2, 2026</time>
+            <label for="review-compose" class="review-form-close" aria-label="Close review form">CLOSE ×</label>
+        </div>
+        <label class="review-field-label" for="review-message">YOUR REVIEW</label>
+        <textarea id="review-message" name="review" rows="5" maxlength="1200" required placeholder="Tell us about your bowl…" aria-describedby="review-prototype-note"></textarea>
+        <div class="review-form-footer">
+            <div class="review-dish-field">
+                <label class="review-field-label" for="review-dish">YOUR DISH</label>
+                <select id="review-dish" name="dish" required>
+                    <option value="" disabled selected>Choose your dish</option>
+                    <option value="fried-egg-minced-pork">Fried Egg &amp; Minced Pork</option>
+                    <option value="chili-fried-pork">Chili-Fried Pork</option>
+                    <option value="stir-fried-beef">Stir-Fried Beef</option>
+                    <option value="wood-ear-shredded-pork">Wood Ear &amp; Shredded Pork</option>
+                </select>
+            </div>
+            <button type="submit" disabled aria-describedby="review-prototype-note">SUBMIT</button>
+        </div>
+        <p id="review-prototype-note">Preview only — your review is not saved or published. Submission is not connected yet.</p>
+    </form>
 
 </section>
 
-<section class="noodle-animation">
-    <div class="noodle-stage">
-
-        <img
-            class="noodle-hand noodle-hand-top"
-            src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533948/hand.webp"
-            alt=""
-        >
-
-        <svg class="hanging-noodle" aria-hidden="true"
-             viewBox="0 0 500 800"
-             preserveAspectRatio="none">
-
-            <path class="noodle-desktop-path" d="M 250 0
-                     C 235 180, 210 330, 225 470
-                     C 240 610, 300 690, 350 800" />
-            <path class="noodle-mobile-path" d="M 500 0 C 300 150, 160 450, 100 600 C 30 790, 420 800, 390 530 C 370 450, 370 430, 394 410" />
-        </svg>
-
-        <div class="bottom-red-extension"></div>
-
-        <img
-            class="noodle-hand noodle-hand-bottom"
-            src="https://res.cloudinary.com/b6rtss2m/image/upload/v1791533949/hand2.webp"
-            alt=""
-        >
-
-    </div>
+<section class="noodle-animation" aria-label="Welcome to your Changsha noodle journey">
+    <!-- Both the chopstick pinch and its short noodle share this proportional canvas. -->
+    <svg class="noodle-stage" viewBox="0 0 1440 1000" aria-hidden="true" focusable="false">
+        <g class="noodle-hand-left">
+<image href="./assets/webp/hand.webp" x="-300" y="310" width="1000" height="803.443" />
+<g class="noodle-ribbons noodle-short">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 669.000 830.000 C 669.000 837.333, 674.968 844.667, 674.500 852.000 C 673.968 860.333, 669.993 868.667, 666.000 877.000 C 662.326 884.667, 651.500 892.333, 651.500 900.000 L 656.500 900.000 C 656.500 892.333, 666.646 884.667, 670.000 877.000 C 673.646 868.667, 677.500 860.333, 677.500 852.000 C 677.500 844.667, 670.000 837.333, 670.000 830.000 Z"/><path fill="#f4aa42" d="M 669.820 830.000 C 669.820 837.333, 677.044 844.667, 676.960 852.000 C 676.864 860.333, 672.988 868.667, 669.280 877.000 C 665.868 884.667, 655.600 892.333, 655.600 900.000 L 656.500 900.000 C 656.500 892.333, 666.646 884.667, 670.000 877.000 C 673.646 868.667, 677.500 860.333, 677.500 852.000 C 677.500 844.667, 670.000 837.333, 670.000 830.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 668.250 830.000 C 668.250 836.667, 672.593 843.333, 671.000 850.000 C 669.009 858.333, 662.500 866.667, 657.500 875.000 C 652.500 883.333, 641.000 891.667, 641.000 900.000 L 649.000 900.000 C 649.000 891.667, 660.167 883.333, 664.500 875.000 C 668.833 866.667, 674.028 858.333, 675.000 850.000 C 675.778 843.333, 669.750 836.667, 669.750 830.000 Z"/><path fill="#ffbd5b" d="M 669.480 830.000 C 669.480 836.667, 675.204 843.333, 674.280 850.000 C 673.124 858.333, 667.693 866.667, 663.240 875.000 C 658.787 883.333, 647.560 891.667, 647.560 900.000 L 649.000 900.000 C 649.000 891.667, 660.167 883.333, 664.500 875.000 C 668.833 866.667, 674.028 858.333, 675.000 850.000 C 675.778 843.333, 669.750 836.667, 669.750 830.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 668.200 830.000 C 668.200 838.000, 675.552 846.000, 674.000 854.000 C 672.319 862.667, 663.493 871.333, 658.500 880.000 C 654.659 886.667, 647.500 893.333, 647.500 900.000 L 650.500 900.000 C 650.500 893.333, 657.804 886.667, 661.500 880.000 C 666.304 871.333, 674.665 862.667, 676.000 854.000 C 677.232 846.000, 669.200 838.000, 669.200 830.000 Z"/><path fill="#edb267" d="M 669.020 830.000 C 669.020 838.000, 676.930 846.000, 675.640 854.000 C 674.243 862.667, 665.798 871.333, 660.960 880.000 C 657.238 886.667, 649.960 893.333, 649.960 900.000 L 650.500 900.000 C 650.500 893.333, 657.804 886.667, 661.500 880.000 C 666.304 871.333, 674.665 862.667, 676.000 854.000 C 677.232 846.000, 669.200 838.000, 669.200 830.000 Z"/></g>
+</g>
+</g>
+<g class="noodle-hand-right">
+            <image href="./assets/webp/hand2.webp" x="970" y="260" width="700" height="933.333" />
+        </g>
+    </svg>
+    <div class="noodle-route noodle-welcome-tail" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<g class="noodle-ribbons noodle-tail-strands">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 651.500 0.000 C 651.500 13.333, 645.056 26.667, 622.000 40.000 C 603.556 50.667, 550.289 61.333, 527.000 72.000 C 506.622 81.333, 491.000 90.667, 491.000 100.000 L 503.000 100.000 C 503.000 90.667, 519.244 81.333, 539.000 72.000 C 561.578 61.333, 612.593 50.667, 630.000 40.000 C 651.759 26.667, 656.500 13.333, 656.500 0.000 Z"/><path fill="#f4aa42" d="M 655.600 0.000 C 655.600 13.333, 650.553 26.667, 628.560 40.000 C 610.966 50.667, 559.546 61.333, 536.840 72.000 C 516.972 81.333, 500.840 90.667, 500.840 100.000 L 503.000 100.000 C 503.000 90.667, 519.244 81.333, 539.000 72.000 C 561.578 61.333, 612.593 50.667, 630.000 40.000 C 651.759 26.667, 656.500 13.333, 656.500 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 641.000 0.000 C 641.000 13.333, 628.963 26.667, 603.500 40.000 C 583.130 50.667, 527.056 61.333, 503.500 72.000 C 482.889 81.333, 471.000 90.667, 471.000 100.000 L 489.000 100.000 C 489.000 90.667, 500.978 81.333, 520.500 72.000 C 542.811 61.333, 595.463 50.667, 614.500 40.000 C 638.296 26.667, 649.000 13.333, 649.000 0.000 Z"/><path fill="#ffbd5b" d="M 647.560 0.000 C 647.560 13.333, 636.616 26.667, 612.520 40.000 C 593.243 50.667, 539.975 61.333, 517.440 72.000 C 497.722 81.333, 485.760 90.667, 485.760 100.000 L 489.000 100.000 C 489.000 90.667, 500.978 81.333, 520.500 72.000 C 542.811 61.333, 595.463 50.667, 614.500 40.000 C 638.296 26.667, 649.000 13.333, 649.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 647.500 0.000 C 647.500 13.333, 635.796 26.667, 612.000 40.000 C 592.963 50.667, 541.578 61.333, 519.000 72.000 C 499.244 81.333, 485.000 90.667, 485.000 100.000 L 493.000 100.000 C 493.000 90.667, 507.556 81.333, 527.000 72.000 C 549.222 61.333, 599.704 50.667, 618.000 40.000 C 640.870 26.667, 650.500 13.333, 650.500 0.000 Z"/><path fill="#edb267" d="M 649.960 0.000 C 649.960 13.333, 639.957 26.667, 616.920 40.000 C 598.490 50.667, 547.846 61.333, 525.560 72.000 C 506.060 81.333, 491.560 90.667, 491.560 100.000 L 493.000 100.000 C 493.000 90.667, 507.556 81.333, 527.000 72.000 C 549.222 61.333, 599.704 50.667, 618.000 40.000 C 640.870 26.667, 650.500 13.333, 650.500 0.000 Z"/></g>
+</g>
+</svg></div>
 </section>
 
-<section class="breakfast">
+<section class="breakfast meal-section" id="breakfast" tabindex="-1" aria-labelledby="breakfast-title">
+    <span class="meal-background" aria-hidden="true"></span>
+    <div class="noodle-route" aria-hidden="true"><svg viewBox="0 0 1440 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<g class="noodle-ribbons noodle-desktop-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 491.000 0.000 C 491.000 60.000, 439.063 120.000, 433.500 180.000 C 424.229 280.000, 432.534 380.000, 446.500 480.000 C 459.534 573.333, 452.577 666.667, 514.500 760.000 C 567.577 840.000, 791.500 920.000, 791.500 1000.000 L 804.500 1000.000 C 804.500 920.000, 582.885 840.000, 529.500 760.000 C 467.218 666.667, 470.534 573.333, 457.500 480.000 C 443.534 380.000, 439.021 280.000, 448.500 180.000 C 454.188 120.000, 503.000 60.000, 503.000 0.000 Z"/><path fill="#f4aa42" d="M 500.840 0.000 C 500.840 60.000, 451.465 120.000, 445.800 180.000 C 436.358 280.000, 441.554 380.000, 455.520 480.000 C 468.554 573.333, 464.583 666.667, 526.800 760.000 C 580.129 840.000, 802.160 920.000, 802.160 1000.000 L 804.500 1000.000 C 804.500 920.000, 582.885 840.000, 529.500 760.000 C 467.218 666.667, 470.534 573.333, 457.500 480.000 C 443.534 380.000, 439.021 280.000, 448.500 180.000 C 454.188 120.000, 503.000 60.000, 503.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 471.000 0.000 C 471.000 60.000, 414.125 120.000, 409.000 180.000 C 400.458 280.000, 416.293 380.000, 430.000 480.000 C 442.793 573.333, 427.474 666.667, 488.500 760.000 C 540.808 840.000, 770.000 920.000, 770.000 1000.000 L 790.000 1000.000 C 790.000 920.000, 564.423 840.000, 511.500 760.000 C 449.756 666.667, 458.954 573.333, 446.000 480.000 C 432.121 380.000, 422.042 280.000, 431.000 180.000 C 436.375 120.000, 489.000 60.000, 489.000 0.000 Z"/><path fill="#ffbd5b" d="M 485.760 0.000 C 485.760 60.000, 432.370 120.000, 427.040 180.000 C 418.157 280.000, 429.272 380.000, 443.120 480.000 C 456.045 573.333, 445.746 666.667, 507.360 760.000 C 560.172 840.000, 786.400 920.000, 786.400 1000.000 L 790.000 1000.000 C 790.000 920.000, 564.423 840.000, 511.500 760.000 C 449.756 666.667, 458.954 573.333, 446.000 480.000 C 432.121 380.000, 422.042 280.000, 431.000 180.000 C 436.375 120.000, 489.000 60.000, 489.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 485.000 0.000 C 485.000 60.000, 430.125 120.000, 425.000 180.000 C 416.458 280.000, 429.690 380.000, 444.000 480.000 C 457.356 573.333, 446.885 666.667, 508.000 760.000 C 560.385 840.000, 784.500 920.000, 784.500 1000.000 L 793.500 1000.000 C 793.500 920.000, 570.538 840.000, 518.000 760.000 C 456.705 666.667, 465.356 573.333, 452.000 480.000 C 437.690 380.000, 426.458 280.000, 435.000 180.000 C 440.125 120.000, 493.000 60.000, 493.000 0.000 Z"/><path fill="#edb267" d="M 491.560 0.000 C 491.560 60.000, 438.325 120.000, 433.200 180.000 C 424.658 280.000, 436.250 380.000, 450.560 480.000 C 463.916 573.333, 454.937 666.667, 516.200 760.000 C 568.711 840.000, 791.880 920.000, 791.880 1000.000 L 793.500 1000.000 C 793.500 920.000, 570.538 840.000, 518.000 760.000 C 456.705 666.667, 465.356 573.333, 452.000 480.000 C 437.690 380.000, 426.458 280.000, 435.000 180.000 C 440.125 120.000, 493.000 60.000, 493.000 0.000 Z"/></g>
+</g>
+<g class="noodle-ribbons noodle-mobile-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 491.000 0.000 C 491.000 16.667, 255.148 33.333, 229.500 50.000 C 162.815 93.333, 212.040 136.667, 214.000 180.000 C 218.373 276.667, 251.417 373.333, 248.500 470.000 C 245.583 566.667, 202.792 663.333, 196.500 760.000 C 191.292 840.000, 214.000 920.000, 214.000 1000.000 L 232.000 1000.000 C 232.000 920.000, 210.745 840.000, 215.500 760.000 C 221.245 663.333, 260.750 566.667, 263.500 470.000 C 266.250 373.333, 235.913 276.667, 232.000 180.000 C 230.246 136.667, 181.259 93.333, 246.500 50.000 C 271.593 33.333, 503.000 16.667, 503.000 0.000 Z"/><path fill="#f4aa42" d="M 500.840 0.000 C 500.840 16.667, 268.633 33.333, 243.440 50.000 C 177.939 93.333, 226.969 136.667, 228.760 180.000 C 232.756 276.667, 263.580 373.333, 260.800 470.000 C 258.020 566.667, 217.924 663.333, 212.080 760.000 C 207.244 840.000, 228.760 920.000, 228.760 1000.000 L 232.000 1000.000 C 232.000 920.000, 210.745 840.000, 215.500 760.000 C 221.245 663.333, 260.750 566.667, 263.500 470.000 C 266.250 373.333, 235.913 276.667, 232.000 180.000 C 230.246 136.667, 181.259 93.333, 246.500 50.000 C 271.593 33.333, 503.000 16.667, 503.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 471.000 0.000 C 471.000 16.667, 229.296 33.333, 203.000 50.000 C 134.630 93.333, 184.833 136.667, 187.000 180.000 C 191.833 276.667, 227.583 373.333, 224.000 470.000 C 220.417 566.667, 172.248 663.333, 165.500 760.000 C 159.915 840.000, 187.000 920.000, 187.000 1000.000 L 213.000 1000.000 C 213.000 920.000, 189.519 840.000, 194.500 760.000 C 200.519 663.333, 242.917 566.667, 246.000 470.000 C 249.083 373.333, 217.373 276.667, 213.000 180.000 C 211.040 136.667, 160.556 93.333, 227.000 50.000 C 252.556 33.333, 489.000 16.667, 489.000 0.000 Z"/><path fill="#ffbd5b" d="M 485.760 0.000 C 485.760 16.667, 248.369 33.333, 222.680 50.000 C 155.889 93.333, 206.323 136.667, 208.320 180.000 C 212.776 276.667, 245.213 373.333, 242.040 470.000 C 238.867 566.667, 195.430 663.333, 189.280 760.000 C 184.190 840.000, 208.320 920.000, 208.320 1000.000 L 213.000 1000.000 C 213.000 920.000, 189.519 840.000, 194.500 760.000 C 200.519 663.333, 242.917 566.667, 246.000 470.000 C 249.083 373.333, 217.373 276.667, 213.000 180.000 C 211.040 136.667, 160.556 93.333, 227.000 50.000 C 252.556 33.333, 489.000 16.667, 489.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 485.000 0.000 C 485.000 16.667, 245.333 33.333, 219.500 50.000 C 152.333 93.333, 203.885 136.667, 206.000 180.000 C 210.718 276.667, 243.083 373.333, 240.000 470.000 C 236.917 566.667, 193.701 663.333, 187.500 760.000 C 182.368 840.000, 206.000 920.000, 206.000 1000.000 L 218.000 1000.000 C 218.000 920.000, 195.670 840.000, 200.500 760.000 C 206.336 663.333, 247.083 566.667, 250.000 470.000 C 252.917 373.333, 222.488 276.667, 218.000 180.000 C 215.988 136.667, 164.296 93.333, 230.500 50.000 C 255.963 33.333, 493.000 16.667, 493.000 0.000 Z"/><path fill="#edb267" d="M 491.560 0.000 C 491.560 16.667, 254.050 33.333, 228.520 50.000 C 162.143 93.333, 213.810 136.667, 215.840 180.000 C 220.370 276.667, 251.147 373.333, 248.200 470.000 C 245.253 566.667, 204.062 663.333, 198.160 760.000 C 193.275 840.000, 215.840 920.000, 215.840 1000.000 L 218.000 1000.000 C 218.000 920.000, 195.670 840.000, 200.500 760.000 C 206.336 663.333, 247.083 566.667, 250.000 470.000 C 252.917 373.333, 222.488 276.667, 218.000 180.000 C 215.988 136.667, 164.296 93.333, 230.500 50.000 C 255.963 33.333, 493.000 16.667, 493.000 0.000 Z"/></g>
+</g>
+</svg></div>
 
         <div class="breakfast-text">
 
-            <h2>
+            <h2 id="breakfast-title">
             06:34 AM/<br>
             BREAKFAST
             </h2>
 
-            <p class="breakfast-slogan">
+            <p class="breakfast-slogan"><button class="meal-story-trigger" type="button" popovertarget="unpack-breakfast" aria-label="打开煎蛋肉末粉包装">
             It sees the city<br>
             before the city<br>
             sees itself.
-            </p>
+            </button></p>
 
         <div class="breakfast-info">
             <p>CODE 01</p>
@@ -326,19 +368,32 @@
     </div>
 
 </section>
-<section class="lunch">
+<section class="lunch meal-section" id="lunch" tabindex="-1" aria-labelledby="lunch-title">
+    <span class="meal-background" aria-hidden="true"></span>
+    <div class="noodle-route" aria-hidden="true"><svg viewBox="0 0 1440 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<g class="noodle-ribbons noodle-desktop-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 791.500 0.000 C 791.500 86.667, 771.270 173.333, 774.500 260.000 C 778.103 356.667, 809.941 453.333, 812.000 550.000 C 813.775 633.333, 786.093 716.667, 786.000 800.000 C 785.926 866.667, 811.500 933.333, 811.500 1000.000 L 824.500 1000.000 C 824.500 933.333, 802.074 866.667, 802.000 800.000 C 801.907 716.667, 825.929 633.333, 824.000 550.000 C 821.762 453.333, 792.927 356.667, 789.500 260.000 C 786.427 173.333, 804.500 86.667, 804.500 0.000 Z"/><path fill="#f4aa42" d="M 802.160 0.000 C 802.160 86.667, 783.699 173.333, 786.800 260.000 C 790.259 356.667, 819.635 453.333, 821.840 550.000 C 823.741 633.333, 799.061 716.667, 799.120 800.000 C 799.167 866.667, 822.160 933.333, 822.160 1000.000 L 824.500 1000.000 C 824.500 933.333, 802.074 866.667, 802.000 800.000 C 801.907 716.667, 825.929 633.333, 824.000 550.000 C 821.762 453.333, 792.927 356.667, 789.500 260.000 C 786.427 173.333, 804.500 86.667, 804.500 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 770.000 0.000 C 770.000 86.667, 744.403 173.333, 748.500 260.000 C 753.070 356.667, 794.299 453.333, 796.000 550.000 C 797.466 633.333, 759.111 716.667, 758.000 800.000 C 757.111 866.667, 790.000 933.333, 790.000 1000.000 L 810.000 1000.000 C 810.000 933.333, 781.407 866.667, 782.000 800.000 C 782.741 716.667, 815.620 633.333, 814.000 550.000 C 812.120 453.333, 775.718 356.667, 771.500 260.000 C 767.718 173.333, 790.000 86.667, 790.000 0.000 Z"/><path fill="#ffbd5b" d="M 786.400 0.000 C 786.400 86.667, 763.521 173.333, 767.360 260.000 C 771.641 356.667, 808.913 453.333, 810.760 550.000 C 812.353 633.333, 778.487 716.667, 777.680 800.000 C 777.034 866.667, 806.400 933.333, 806.400 1000.000 L 810.000 1000.000 C 810.000 933.333, 781.407 866.667, 782.000 800.000 C 782.741 716.667, 815.620 633.333, 814.000 550.000 C 812.120 453.333, 775.718 356.667, 771.500 260.000 C 767.718 173.333, 790.000 86.667, 790.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 784.500 0.000 C 784.500 86.667, 764.297 173.333, 768.000 260.000 C 772.130 356.667, 806.299 453.333, 808.000 550.000 C 809.466 633.333, 778.148 716.667, 777.500 800.000 C 776.981 866.667, 804.500 933.333, 804.500 1000.000 L 813.500 1000.000 C 813.500 933.333, 788.130 866.667, 788.500 800.000 C 788.963 716.667, 817.620 633.333, 816.000 550.000 C 814.120 453.333, 781.955 356.667, 778.000 260.000 C 774.455 173.333, 793.500 86.667, 793.500 0.000 Z"/><path fill="#edb267" d="M 791.880 0.000 C 791.880 86.667, 772.626 173.333, 776.200 260.000 C 780.186 356.667, 812.713 453.333, 814.560 550.000 C 816.153 633.333, 787.016 716.667, 786.520 800.000 C 786.123 866.667, 811.880 933.333, 811.880 1000.000 L 813.500 1000.000 C 813.500 933.333, 788.130 866.667, 788.500 800.000 C 788.963 716.667, 817.620 633.333, 816.000 550.000 C 814.120 453.333, 781.955 356.667, 778.000 260.000 C 774.455 173.333, 793.500 86.667, 793.500 0.000 Z"/></g>
+</g>
+<g class="noodle-ribbons noodle-mobile-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 214.000 0.000 C 214.000 93.333, 188.385 186.667, 194.500 280.000 C 201.052 380.000, 251.630 480.000, 252.000 580.000 C 252.296 660.000, 203.738 740.000, 196.500 820.000 C 191.071 880.000, 214.000 940.000, 214.000 1000.000 L 232.000 1000.000 C 232.000 940.000, 210.357 880.000, 215.500 820.000 C 222.357 740.000, 268.296 660.000, 268.000 580.000 C 267.630 480.000, 219.707 380.000, 213.500 280.000 C 207.707 186.667, 232.000 93.333, 232.000 0.000 Z"/><path fill="#f4aa42" d="M 228.760 0.000 C 228.760 93.333, 204.229 186.667, 210.080 280.000 C 216.349 380.000, 264.750 480.000, 265.120 580.000 C 265.416 660.000, 219.006 740.000, 212.080 820.000 C 206.886 880.000, 228.760 940.000, 228.760 1000.000 L 232.000 1000.000 C 232.000 940.000, 210.357 880.000, 215.500 820.000 C 222.357 740.000, 268.296 660.000, 268.000 580.000 C 267.630 480.000, 219.707 380.000, 213.500 280.000 C 207.707 186.667, 232.000 93.333, 232.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 187.000 0.000 C 187.000 93.333, 157.241 186.667, 164.000 280.000 C 171.241 380.000, 228.630 480.000, 229.000 580.000 C 229.296 660.000, 174.000 740.000, 166.000 820.000 C 160.000 880.000, 187.000 940.000, 187.000 1000.000 L 213.000 1000.000 C 213.000 940.000, 188.571 880.000, 194.000 820.000 C 201.238 740.000, 251.296 660.000, 251.000 580.000 C 250.630 480.000, 198.552 380.000, 192.000 280.000 C 185.885 186.667, 213.000 93.333, 213.000 0.000 Z"/><path fill="#ffbd5b" d="M 208.320 0.000 C 208.320 93.333, 180.729 186.667, 186.960 280.000 C 193.636 380.000, 246.670 480.000, 247.040 580.000 C 247.336 660.000, 196.335 740.000, 188.960 820.000 C 183.429 880.000, 208.320 940.000, 208.320 1000.000 L 213.000 1000.000 C 213.000 940.000, 188.571 880.000, 194.000 820.000 C 201.238 740.000, 251.296 660.000, 251.000 580.000 C 250.630 480.000, 198.552 380.000, 192.000 280.000 C 185.885 186.667, 213.000 93.333, 213.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 206.000 0.000 C 206.000 93.333, 180.546 186.667, 186.500 280.000 C 192.879 380.000, 242.722 480.000, 243.000 580.000 C 243.222 660.000, 195.048 740.000, 188.000 820.000 C 182.714 880.000, 206.000 940.000, 206.000 1000.000 L 218.000 1000.000 C 218.000 940.000, 195.000 880.000, 200.000 820.000 C 206.667 740.000, 253.074 660.000, 253.000 580.000 C 252.907 480.000, 205.534 380.000, 199.500 280.000 C 193.868 186.667, 218.000 93.333, 218.000 0.000 Z"/><path fill="#edb267" d="M 215.840 0.000 C 215.840 93.333, 191.470 186.667, 197.160 280.000 C 203.257 380.000, 251.074 480.000, 251.200 580.000 C 251.301 660.000, 204.575 740.000, 197.840 820.000 C 192.789 880.000, 215.840 940.000, 215.840 1000.000 L 218.000 1000.000 C 218.000 940.000, 195.000 880.000, 200.000 820.000 C 206.667 740.000, 253.074 660.000, 253.000 580.000 C 252.907 480.000, 205.534 380.000, 199.500 280.000 C 193.868 186.667, 218.000 93.333, 218.000 0.000 Z"/></g>
+</g>
+</svg></div>
 
     <div class="lunch-text">
 
-        <h2>
+        <h2 id="lunch-title">
             12:18 PM/<br>
             LUNCH
         </h2>
 
-        <p class="lunch-slogan">
+        <p class="lunch-slogan"><button class="meal-story-trigger" type="button" popovertarget="unpack-lunch" aria-label="打开辣椒炒肉粉包装">
             The city doesn't stop.<br>
             It just stops for lunch.
-        </p>
+        </button></p>
 
         <div class="lunch-info">
             <p class="lunch-code">CODE2</p>
@@ -357,19 +412,32 @@
     </div>
 
 </section>
-<section class="dinner">
+<section class="dinner meal-section" id="dinner" tabindex="-1" aria-labelledby="dinner-title">
+    <span class="meal-background" aria-hidden="true"></span>
+    <div class="noodle-route" aria-hidden="true"><svg viewBox="0 0 1440 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<g class="noodle-ribbons noodle-desktop-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 811.500 0.000 C 811.500 80.000, 773.885 160.000, 773.500 240.000 C 773.051 333.333, 816.090 426.667, 809.000 520.000 C 802.923 600.000, 758.417 680.000, 734.000 760.000 C 709.583 840.000, 662.500 920.000, 662.500 1000.000 L 677.500 1000.000 C 677.500 920.000, 726.083 840.000, 750.000 760.000 C 773.917 680.000, 815.077 600.000, 821.000 520.000 C 827.910 426.667, 787.872 333.333, 788.500 240.000 C 789.038 160.000, 824.500 80.000, 824.500 0.000 Z"/><path fill="#f4aa42" d="M 822.160 0.000 C 822.160 80.000, 786.311 160.000, 785.800 240.000 C 785.204 333.333, 825.783 426.667, 818.840 520.000 C 812.889 600.000, 771.127 680.000, 747.120 760.000 C 723.113 840.000, 674.800 920.000, 674.800 1000.000 L 677.500 1000.000 C 677.500 920.000, 726.083 840.000, 750.000 760.000 C 773.917 680.000, 815.077 600.000, 821.000 520.000 C 827.910 426.667, 787.872 333.333, 788.500 240.000 C 789.038 160.000, 824.500 80.000, 824.500 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 790.000 0.000 C 790.000 80.000, 748.423 160.000, 748.500 240.000 C 748.590 333.333, 797.769 426.667, 790.500 520.000 C 784.269 600.000, 733.250 680.000, 708.000 760.000 C 682.750 840.000, 639.000 920.000, 639.000 1000.000 L 661.000 1000.000 C 661.000 920.000, 707.250 840.000, 732.000 760.000 C 756.750 680.000, 803.423 600.000, 809.500 520.000 C 816.590 426.667, 771.410 333.333, 771.500 240.000 C 771.577 160.000, 810.000 80.000, 810.000 0.000 Z"/><path fill="#ffbd5b" d="M 806.400 0.000 C 806.400 80.000, 767.409 160.000, 767.360 240.000 C 767.303 333.333, 813.202 426.667, 806.080 520.000 C 799.975 600.000, 752.520 680.000, 727.680 760.000 C 702.840 840.000, 657.040 920.000, 657.040 1000.000 L 661.000 1000.000 C 661.000 920.000, 707.250 840.000, 732.000 760.000 C 756.750 680.000, 803.423 600.000, 809.500 520.000 C 816.590 426.667, 771.410 333.333, 771.500 240.000 C 771.577 160.000, 810.000 80.000, 810.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 804.500 0.000 C 804.500 80.000, 767.462 160.000, 767.000 240.000 C 766.462 333.333, 808.769 426.667, 801.500 520.000 C 795.269 600.000, 750.917 680.000, 726.500 760.000 C 702.083 840.000, 655.000 920.000, 655.000 1000.000 L 665.000 1000.000 C 665.000 920.000, 713.250 840.000, 737.500 760.000 C 761.750 680.000, 804.423 600.000, 810.500 520.000 C 817.590 426.667, 776.462 333.333, 777.000 240.000 C 777.462 160.000, 813.500 80.000, 813.500 0.000 Z"/><path fill="#edb267" d="M 811.880 0.000 C 811.880 80.000, 775.662 160.000, 775.200 240.000 C 774.662 333.333, 816.002 426.667, 808.880 520.000 C 802.775 600.000, 759.800 680.000, 735.520 760.000 C 711.240 840.000, 663.200 920.000, 663.200 1000.000 L 665.000 1000.000 C 665.000 920.000, 713.250 840.000, 737.500 760.000 C 761.750 680.000, 804.423 600.000, 810.500 520.000 C 817.590 426.667, 776.462 333.333, 777.000 240.000 C 777.462 160.000, 813.500 80.000, 813.500 0.000 Z"/></g>
+</g>
+<g class="noodle-ribbons noodle-mobile-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="#ffda91" d="M 214.000 0.000 C 214.000 86.667, 249.327 173.333, 246.000 260.000 C 242.161 360.000, 193.704 460.000, 192.500 560.000 C 191.537 640.000, 235.591 720.000, 239.500 800.000 C 242.758 866.667, 214.000 933.333, 214.000 1000.000 L 232.000 1000.000 C 232.000 933.333, 257.606 866.667, 254.500 800.000 C 250.773 720.000, 210.389 640.000, 211.500 560.000 C 212.889 460.000, 258.339 360.000, 262.000 260.000 C 265.173 173.333, 232.000 86.667, 232.000 0.000 Z"/><path fill="#f4aa42" d="M 228.760 0.000 C 228.760 86.667, 262.320 173.333, 259.120 260.000 C 255.427 360.000, 209.436 460.000, 208.080 560.000 C 206.996 640.000, 248.040 720.000, 251.800 800.000 C 254.933 866.667, 228.760 933.333, 228.760 1000.000 L 232.000 1000.000 C 232.000 933.333, 257.606 866.667, 254.500 800.000 C 250.773 720.000, 210.389 640.000, 211.500 560.000 C 212.889 460.000, 258.339 360.000, 262.000 260.000 C 265.173 173.333, 232.000 86.667, 232.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 187.000 0.000 C 187.000 86.667, 223.869 173.333, 220.000 260.000 C 215.536 360.000, 162.556 460.000, 162.000 560.000 C 161.556 640.000, 212.455 720.000, 217.000 800.000 C 220.788 866.667, 187.000 933.333, 187.000 1000.000 L 213.000 1000.000 C 213.000 933.333, 242.485 866.667, 239.000 800.000 C 234.818 720.000, 189.259 640.000, 190.000 560.000 C 190.926 460.000, 239.893 360.000, 244.000 260.000 C 247.560 173.333, 213.000 86.667, 213.000 0.000 Z"/><path fill="#ffbd5b" d="M 208.320 0.000 C 208.320 86.667, 243.295 173.333, 239.680 260.000 C 235.509 360.000, 185.819 460.000, 184.960 560.000 C 184.273 640.000, 230.793 720.000, 235.040 800.000 C 238.579 866.667, 208.320 933.333, 208.320 1000.000 L 213.000 1000.000 C 213.000 933.333, 242.485 866.667, 239.000 800.000 C 234.818 720.000, 189.259 640.000, 190.000 560.000 C 190.926 460.000, 239.893 360.000, 244.000 260.000 C 247.560 173.333, 213.000 86.667, 213.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 206.000 0.000 C 206.000 86.667, 237.982 173.333, 234.500 260.000 C 230.482 360.000, 183.778 460.000, 183.500 560.000 C 183.278 640.000, 228.909 720.000, 233.000 800.000 C 236.409 866.667, 206.000 933.333, 206.000 1000.000 L 218.000 1000.000 C 218.000 933.333, 246.258 866.667, 243.000 800.000 C 239.091 720.000, 196.130 640.000, 196.500 560.000 C 196.963 460.000, 241.661 360.000, 245.500 260.000 C 248.827 173.333, 218.000 86.667, 218.000 0.000 Z"/><path fill="#edb267" d="M 215.840 0.000 C 215.840 86.667, 246.875 173.333, 243.520 260.000 C 239.649 360.000, 194.590 460.000, 194.160 560.000 C 193.816 640.000, 237.258 720.000, 241.200 800.000 C 244.485 866.667, 215.840 933.333, 215.840 1000.000 L 218.000 1000.000 C 218.000 933.333, 246.258 866.667, 243.000 800.000 C 239.091 720.000, 196.130 640.000, 196.500 560.000 C 196.963 460.000, 241.661 360.000, 245.500 260.000 C 248.827 173.333, 218.000 86.667, 218.000 0.000 Z"/></g>
+</g>
+</svg></div>
 
     <div class="dinner-text">
 
-        <h2>
-            19:26 PM/<br>
+        <h2 id="dinner-title">
+            07:26 PM/<br>
             DINNER
         </h2>
 
-        <p class="dinner-slogan">
+        <p class="dinner-slogan"><button class="meal-story-trigger" type="button" popovertarget="unpack-dinner" aria-label="打开小炒牛肉粉包装">
             The day gets quieter.<br>
             The table gets louder.
-        </p>
+        </button></p>
 
         <div class="dinner-info">
             <p class="dinner-code">CODE3</p>
@@ -387,21 +455,35 @@
     </div>
 
 </section>
-<section class="late-night">
+<section class="late-night meal-section" id="late-night" tabindex="-1" aria-labelledby="late-night-title">
+    <span class="meal-background" aria-hidden="true"></span>
+    <div class="noodle-route" aria-hidden="true"><svg viewBox="0 0 1440 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<defs><linearGradient id="noodle-bowl-back" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000"><stop offset="0" stop-color="#ffda91"/><stop offset=".72" stop-color="#ffda91"/><stop offset="1" stop-color="#ffbf5c"/></linearGradient></defs>
+<g class="noodle-ribbons noodle-desktop-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="url(#noodle-bowl-back)" d="M 662.500 0.000 C 662.500 93.333, 665.385 186.667, 733.500 280.000 C 791.885 360.000, 1004.044 440.000, 1042.000 520.000 C 1075.211 590.000, 993.974 660.000, 947.000 730.000 C 908.974 786.667, 819.741 843.333, 787.000 900.000 C 767.741 933.333, 789.667 966.667, 791.000 1000.000 L 831.000 1000.000 C 829.667 966.667, 806.975 933.333, 825.000 900.000 C 855.642 843.333, 941.061 786.667, 977.000 730.000 C 1021.395 660.000, 1100.922 590.000, 1066.000 520.000 C 1026.089 440.000, 812.269 360.000, 752.500 280.000 C 682.769 186.667, 677.500 93.333, 677.500 0.000 Z"/><path fill="#f4aa42" d="M 674.800 0.000 C 674.800 93.333, 679.640 186.667, 749.080 280.000 C 808.600 360.000, 1022.121 440.000, 1061.680 520.000 C 1096.294 590.000, 1016.459 660.000, 971.600 730.000 C 935.286 786.667, 848.676 843.333, 818.160 900.000 C 800.209 933.333, 824.867 966.667, 826.200 1000.000 L 831.000 1000.000 C 829.667 966.667, 806.975 933.333, 825.000 900.000 C 855.642 843.333, 941.061 786.667, 977.000 730.000 C 1021.395 660.000, 1100.922 590.000, 1066.000 520.000 C 1026.089 440.000, 812.269 360.000, 752.500 280.000 C 682.769 186.667, 677.500 93.333, 677.500 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 639.000 0.000 C 639.000 93.333, 640.333 186.667, 708.000 280.000 C 766.000 360.000, 979.556 440.000, 1016.000 520.000 C 1047.889 590.000, 958.132 660.000, 913.000 730.000 C 876.465 786.667, 804.580 843.333, 771.000 900.000 C 751.247 933.333, 756.333 966.667, 753.000 1000.000 L 798.000 1000.000 C 801.333 966.667, 794.605 933.333, 813.000 900.000 C 844.272 843.333, 912.553 786.667, 947.000 730.000 C 989.553 660.000, 1077.444 590.000, 1044.000 520.000 C 1005.778 440.000, 790.923 360.000, 732.000 280.000 C 663.256 186.667, 661.000 93.333, 661.000 0.000 Z"/><path fill="#ffbd5b" d="M 657.040 0.000 C 657.040 93.333, 659.130 186.667, 727.680 280.000 C 786.437 360.000, 1001.058 440.000, 1038.960 520.000 C 1072.124 590.000, 983.897 660.000, 940.880 730.000 C 906.057 786.667, 839.205 843.333, 805.440 900.000 C 785.578 933.333, 783.333 966.667, 780.000 1000.000 L 798.000 1000.000 C 801.333 966.667, 794.605 933.333, 813.000 900.000 C 844.272 843.333, 912.553 786.667, 947.000 730.000 C 989.553 660.000, 1077.444 590.000, 1044.000 520.000 C 1005.778 440.000, 790.923 360.000, 732.000 280.000 C 663.256 186.667, 661.000 93.333, 661.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 655.000 0.000 C 655.000 93.333, 659.564 186.667, 727.500 280.000 C 785.731 360.000, 996.522 440.000, 1033.500 520.000 C 1065.856 590.000, 975.474 660.000, 935.500 730.000 C 903.140 786.667, 845.358 843.333, 816.500 900.000 C 799.525 933.333, 804.000 966.667, 798.000 1000.000 L 821.000 1000.000 C 827.000 966.667, 822.772 933.333, 839.500 900.000 C 867.938 843.333, 925.035 786.667, 956.500 730.000 C 995.368 660.000, 1084.100 590.000, 1050.500 520.000 C 1012.100 440.000, 799.808 360.000, 740.500 280.000 C 671.308 186.667, 665.000 93.333, 665.000 0.000 Z"/><path fill="#edb267" d="M 663.200 0.000 C 663.200 93.333, 669.194 186.667, 738.160 280.000 C 797.274 360.000, 1009.296 440.000, 1047.440 520.000 C 1080.816 590.000, 991.787 660.000, 952.720 730.000 C 921.094 786.667, 863.198 843.333, 835.360 900.000 C 818.985 933.333, 826.080 966.667, 820.080 1000.000 L 821.000 1000.000 C 827.000 966.667, 822.772 933.333, 839.500 900.000 C 867.938 843.333, 925.035 786.667, 956.500 730.000 C 995.368 660.000, 1084.100 590.000, 1050.500 520.000 C 1012.100 440.000, 799.808 360.000, 740.500 280.000 C 671.308 186.667, 665.000 93.333, 665.000 0.000 Z"/></g>
+</g>
+<g class="noodle-ribbons noodle-mobile-ribbons">
+<g class="noodle-strand noodle-strand-2"><path fill="url(#noodle-bowl-back)" d="M 214.000 0.000 C 214.000 116.667, 195.581 233.333, 195.500 350.000 C 195.414 473.333, 208.455 596.667, 213.500 720.000 C 214.455 743.333, 187.833 766.667, 213.500 790.000 C 235.500 810.000, 255.955 830.000, 356.500 850.000 C 440.288 866.667, 700.742 883.333, 766.500 900.000 C 845.409 920.000, 785.600 940.000, 790.500 960.000 C 793.767 973.333, 790.467 986.667, 791.000 1000.000 L 831.000 1000.000 C 830.467 986.667, 833.433 973.333, 829.500 960.000 C 823.600 940.000, 882.227 920.000, 801.500 900.000 C 734.227 883.333, 470.803 866.667, 385.500 850.000 C 283.136 830.000, 261.423 810.000, 238.500 790.000 C 211.756 766.667, 237.667 743.333, 236.500 720.000 C 230.333 596.667, 217.271 473.333, 216.500 350.000 C 215.771 233.333, 232.000 116.667, 232.000 0.000 Z"/><path fill="#f4aa42" d="M 228.760 0.000 C 228.760 116.667, 212.137 233.333, 212.720 350.000 C 213.337 473.333, 226.395 596.667, 232.360 720.000 C 233.488 743.333, 207.450 766.667, 234.000 790.000 C 256.757 810.000, 278.244 830.000, 380.280 850.000 C 465.310 866.667, 728.200 883.333, 795.200 900.000 C 875.600 920.000, 816.280 940.000, 822.480 960.000 C 826.613 973.333, 825.667 986.667, 826.200 1000.000 L 831.000 1000.000 C 830.467 986.667, 833.433 973.333, 829.500 960.000 C 823.600 940.000, 882.227 920.000, 801.500 900.000 C 734.227 883.333, 470.803 866.667, 385.500 850.000 C 283.136 830.000, 261.423 810.000, 238.500 790.000 C 211.756 766.667, 237.667 743.333, 236.500 720.000 C 230.333 596.667, 217.271 473.333, 216.500 350.000 C 215.771 233.333, 232.000 116.667, 232.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-1"><path fill="#ffdda2" d="M 187.000 0.000 C 187.000 116.667, 165.243 233.333, 165.000 350.000 C 164.743 473.333, 180.034 596.667, 185.500 720.000 C 186.534 743.333, 159.821 766.667, 184.500 790.000 C 205.654 810.000, 225.545 830.000, 323.000 850.000 C 404.212 866.667, 654.742 883.333, 720.500 900.000 C 799.409 920.000, 750.500 940.000, 757.000 960.000 C 761.333 973.333, 754.333 986.667, 753.000 1000.000 L 798.000 1000.000 C 799.333 986.667, 806.133 973.333, 801.000 960.000 C 793.300 940.000, 840.227 920.000, 759.500 900.000 C 692.227 883.333, 439.424 866.667, 357.000 850.000 C 258.091 830.000, 237.423 810.000, 215.500 790.000 C 189.923 766.667, 215.587 743.333, 214.500 720.000 C 208.754 596.667, 195.257 473.333, 195.000 350.000 C 194.757 233.333, 213.000 116.667, 213.000 0.000 Z"/><path fill="#ffbd5b" d="M 208.320 0.000 C 208.320 116.667, 189.444 233.333, 189.600 350.000 C 189.764 473.333, 203.584 596.667, 209.280 720.000 C 210.358 743.333, 184.505 766.667, 209.920 790.000 C 231.705 810.000, 252.233 830.000, 350.880 850.000 C 433.086 866.667, 685.480 883.333, 752.480 900.000 C 832.880 920.000, 787.576 940.000, 793.080 960.000 C 796.749 973.333, 781.333 986.667, 780.000 1000.000 L 798.000 1000.000 C 799.333 986.667, 806.133 973.333, 801.000 960.000 C 793.300 940.000, 840.227 920.000, 759.500 900.000 C 692.227 883.333, 439.424 866.667, 357.000 850.000 C 258.091 830.000, 237.423 810.000, 215.500 790.000 C 189.923 766.667, 215.587 743.333, 214.500 720.000 C 208.754 596.667, 195.257 473.333, 195.000 350.000 C 194.757 233.333, 213.000 116.667, 213.000 0.000 Z"/></g>
+<g class="noodle-strand noodle-strand-3"><path fill="#fee0aa" d="M 206.000 0.000 C 206.000 116.667, 188.000 233.333, 188.000 350.000 C 188.000 473.333, 200.955 596.667, 206.000 720.000 C 206.955 743.333, 180.872 766.667, 206.000 790.000 C 227.538 810.000, 238.455 830.000, 346.000 850.000 C 435.621 866.667, 727.727 883.333, 797.500 900.000 C 881.227 920.000, 806.400 940.000, 806.500 960.000 C 806.567 973.333, 800.400 986.667, 798.000 1000.000 L 821.000 1000.000 C 823.400 986.667, 829.567 973.333, 829.500 960.000 C 829.400 940.000, 904.773 920.000, 820.500 900.000 C 750.273 883.333, 456.379 866.667, 366.000 850.000 C 257.545 830.000, 246.154 810.000, 224.000 790.000 C 198.154 766.667, 223.167 743.333, 222.000 720.000 C 215.833 596.667, 202.685 473.333, 202.000 350.000 C 201.352 233.333, 218.000 116.667, 218.000 0.000 Z"/><path fill="#edb267" d="M 215.840 0.000 C 215.840 116.667, 198.949 233.333, 199.480 350.000 C 200.042 473.333, 213.155 596.667, 219.120 720.000 C 220.248 743.333, 195.043 766.667, 220.760 790.000 C 242.803 810.000, 254.109 830.000, 362.400 850.000 C 452.642 866.667, 746.215 883.333, 816.360 900.000 C 900.535 920.000, 824.616 940.000, 825.360 960.000 C 825.856 973.333, 822.480 986.667, 820.080 1000.000 L 821.000 1000.000 C 823.400 986.667, 829.567 973.333, 829.500 960.000 C 829.400 940.000, 904.773 920.000, 820.500 900.000 C 750.273 883.333, 456.379 866.667, 366.000 850.000 C 257.545 830.000, 246.154 810.000, 224.000 790.000 C 198.154 766.667, 223.167 743.333, 222.000 720.000 C 215.833 596.667, 202.685 473.333, 202.000 350.000 C 201.352 233.333, 218.000 116.667, 218.000 0.000 Z"/></g>
+</g>
+</svg></div>
 
     <div class="late-night-text">
 
-        <h2>
+        <h2 id="late-night-title">
             01:47 AM/<br>
             LATE-NIGHT SNACK
         </h2>
 
-        <p class="late-night-slogan">
+        <p class="late-night-slogan"><button class="meal-story-trigger" type="button" popovertarget="unpack-late-night" aria-label="打开木耳肉丝粉包装">
             Some are ending<br>
             their day.<br>
             Some are just<br>
             beginning theirs.
-        </p>
+        </button></p>
 
         <div class="late-night-info">
             <p class="late-night-code">CODE4</p>
@@ -420,7 +502,20 @@
 
 </section>
 
-<section class="bowl-section">
+<section class="bowl-section" id="bowl-finale" aria-label="Build your own bowl">
+    <div class="bowl-art">
+        <div class="bowl-toppings" aria-hidden="true">
+            <span class="floating-topping topping-one"><i class="topping-shape topping-scallion"></i></span>
+            <span class="floating-topping topping-two"><i class="topping-shape topping-chili"></i></span>
+            <span class="floating-topping topping-three"><i class="topping-shape topping-mince"></i></span>
+            <span class="floating-topping topping-four"><i class="topping-shape topping-chili"></i></span>
+            <span class="floating-topping topping-five"><i class="topping-shape topping-scallion"></i></span>
+            <span class="floating-topping topping-six"><i class="topping-shape topping-mince"></i></span>
+            <span class="floating-topping topping-seven"><i class="topping-shape topping-chili"></i></span>
+            <span class="floating-topping topping-eight"><i class="topping-shape topping-mince"></i></span>
+        </div>
+    </div>
+    <div class="bowl-action"><a class="bowl-build-link" href="./build-your-own.html">BUILD YOUR OWN</a></div>
 </section>
 <footer class="footer">
 
@@ -482,5 +577,94 @@
 
 </footer>
 
+
+<!-- Native popovers: no fragment navigation or scripting. -->
+<div class="noodle-unpack" id="unpack-breakfast" popover="auto" role="dialog" aria-label="煎蛋肉末粉包装与食材">
+    <button class="unpack-close" type="button" popovertarget="unpack-breakfast" popovertargetaction="hide" aria-label="关闭煎蛋肉末粉详情">×</button>
+    <form class="unpack-stage" id="unpack-form-breakfast">
+        <input class="tear-state" type="checkbox" id="tear-breakfast" aria-label="撕开煎蛋肉末粉包装" aria-controls="ingredients-breakfast">
+        <label class="tear-hint" for="tear-breakfast">TEAR TO OPEN</label>
+        <img class="ingredient-art" id="ingredients-breakfast" src="./assets/fried-egg-rice-noodles.webp" alt="煎蛋肉末粉食材分解图：菜名、分层食材说明及青花瓷碗" width="1024" height="1536">
+        <div class="package-pieces" aria-hidden="true">
+            <img class="package-seal" src="./assets/webp/egg noodle2.webp" alt="">
+            <img class="package-body" src="./assets/webp/egg noodle2.webp" alt="">
+        </div>
+    </form>
+    <button type="reset" form="unpack-form-breakfast" class="unpack-reset">VIEW PACKAGE AGAIN</button>
+</div>
+<div class="noodle-unpack" id="unpack-lunch" popover="auto" role="dialog" aria-label="辣椒炒肉粉包装与食材">
+    <button class="unpack-close" type="button" popovertarget="unpack-lunch" popovertargetaction="hide" aria-label="关闭辣椒炒肉粉详情">×</button>
+    <form class="unpack-stage" id="unpack-form-lunch">
+        <input class="tear-state" type="checkbox" id="tear-lunch" aria-label="撕开辣椒炒肉粉包装" aria-controls="ingredients-lunch">
+        <label class="tear-hint" for="tear-lunch">TEAR TO OPEN</label>
+        <img class="ingredient-art" id="ingredients-lunch" src="./assets/辣椒炒肉粉食材分解图.webp" alt="辣椒炒肉粉食材分解图：菜名、分层食材说明及青花瓷碗" width="1024" height="1536">
+        <div class="package-pieces" aria-hidden="true">
+            <img class="package-seal" src="./assets/webp/lajia noodle1.webp" alt="">
+            <img class="package-body" src="./assets/webp/lajia noodle1.webp" alt="">
+        </div>
+    </form>
+    <button type="reset" form="unpack-form-lunch" class="unpack-reset">VIEW PACKAGE AGAIN</button>
+</div>
+<div class="noodle-unpack" id="unpack-dinner" popover="auto" role="dialog" aria-label="小炒牛肉粉包装与食材">
+    <button class="unpack-close" type="button" popovertarget="unpack-dinner" popovertargetaction="hide" aria-label="关闭小炒牛肉粉详情">×</button>
+    <form class="unpack-stage" id="unpack-form-dinner">
+        <input class="tear-state" type="checkbox" id="tear-dinner" aria-label="撕开小炒牛肉粉包装" aria-controls="ingredients-dinner">
+        <label class="tear-hint" for="tear-dinner">TEAR TO OPEN</label>
+        <img class="ingredient-art" id="ingredients-dinner" src="./assets/beef-rice-noodles.webp" alt="小炒牛肉粉食材分解图：菜名、分层食材说明及青花瓷碗" width="1024" height="1536">
+        <div class="package-pieces" aria-hidden="true">
+            <img class="package-seal" src="./assets/webp/niu noodle2.webp" alt="">
+            <img class="package-body" src="./assets/webp/niu noodle2.webp" alt="">
+        </div>
+    </form>
+    <button type="reset" form="unpack-form-dinner" class="unpack-reset">VIEW PACKAGE AGAIN</button>
+</div>
+<div class="noodle-unpack" id="unpack-late-night" popover="auto" role="dialog" aria-label="木耳肉丝粉包装与食材">
+    <button class="unpack-close" type="button" popovertarget="unpack-late-night" popovertargetaction="hide" aria-label="关闭木耳肉丝粉详情">×</button>
+    <form class="unpack-stage" id="unpack-form-late-night">
+        <input class="tear-state" type="checkbox" id="tear-late-night" aria-label="撕开木耳肉丝粉包装" aria-controls="ingredients-late-night">
+        <label class="tear-hint" for="tear-late-night">TEAR TO OPEN</label>
+        <img class="ingredient-art" id="ingredients-late-night" src="./assets/wood-ear-rice-noodles.webp" alt="木耳肉丝粉食材分解图：菜名、分层食材说明及青花瓷碗" width="1024" height="1536">
+        <div class="package-pieces" aria-hidden="true">
+            <img class="package-seal" src="./assets/webp/muer noodle2.webp" alt="">
+            <img class="package-body" src="./assets/webp/muer noodle2.webp" alt="">
+        </div>
+    </form>
+    <button type="reset" form="unpack-form-late-night" class="unpack-reset">VIEW PACKAGE AGAIN</button>
+</div>
+
+<!-- Account UI preview: intentionally no form submission or persistence. -->
+<section id="account-popover" class="account-popover" popover="auto" role="dialog" aria-labelledby="account-title" aria-describedby="account-preview-note">
+    <button class="account-close" type="button" popovertarget="account-popover" popovertargetaction="hide" aria-label="Close account window">×</button>
+    <h2 id="account-title">Create an account or log in</h2>
+    <div class="account-card">
+        <input class="account-tab-input account-tab-signup" type="radio" name="account-view" id="account-signup" aria-controls="account-signup-panel">
+        <input class="account-tab-input account-tab-login" type="radio" name="account-view" id="account-login" aria-controls="account-login-panel" checked>
+        <div class="account-tabs" role="group" aria-label="Choose account form">
+            <label for="account-signup">Sign Up</label>
+            <label for="account-login">Log In</label>
+        </div>
+        <div id="account-login-panel" class="account-form account-login-panel" role="group" aria-label="Log In">
+            <label for="account-login-email">Email</label>
+            <input id="account-login-email" type="email" placeholder="Your email address" autocomplete="off" spellcheck="false" autocapitalize="none">
+            <label for="account-login-password">Password</label>
+            <input id="account-login-password" type="password" placeholder="Your password" autocomplete="off">
+            <button class="account-primary" type="button" aria-describedby="account-preview-note">Log In</button>
+        </div>
+        <div id="account-signup-panel" class="account-form account-signup-panel" role="group" aria-label="Sign Up">
+            <label for="account-signup-name">Name</label>
+            <input id="account-signup-name" type="text" placeholder="Your full name" autocomplete="off">
+            <label for="account-signup-email">Email</label>
+            <input id="account-signup-email" type="email" placeholder="Your email address" autocomplete="off" spellcheck="false" autocapitalize="none">
+            <label for="account-signup-address">Delivery Address (Optional)</label>
+            <input id="account-signup-address" type="text" placeholder="Street, house number and apartment number" autocomplete="off">
+            <label for="account-signup-password">Password</label>
+            <input id="account-signup-password" type="password" placeholder="Create a password" autocomplete="off" aria-describedby="account-preview-note">
+            <label for="account-signup-confirm">Confirm Password</label>
+            <input id="account-signup-confirm" type="password" placeholder="Re-enter your password" autocomplete="off">
+            <button class="account-primary" type="button" aria-describedby="account-preview-note">Create Account</button>
+        </div>
+        <p id="account-preview-note">Interface preview only. These buttons do not log you in or create an account. Your details are not submitted or saved by this site.</p>
+    </div>
+</section>
 </body>
 </html>

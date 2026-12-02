@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic | Changsha Noodle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body id="page-top" class="category-page">
+<header>
+    <nav id="navigation" aria-label="Main navigation">
+
+        <a href="#navigation" class="nav-toggle">MENU</a>
+        <a href="#page-top" class="nav-dismiss">CLOSE</a>
+
+        <div class="nav-left" id="navigation-left">
+            <a href="./index.html#shop-panel" id="shop-button">SHOP</a>
+            <a href="#">About</a>
+            <a href="#">Help or Ask</a>
+            <a href="#">Order</a>
+        </div>
+
+        <a href="./index.html#page-top" class="logo">C.S RN</a>
+
+        <div class="nav-right" id="navigation-right">
+            <a href="#">Gift card</a>
+            <a href="#">Reserve</a>
+            <button type="button" popovertarget="account-popover">Log In</button>
+        </div>
+
+    </nav>
+</header>
+<main class="category-layout">
+<div class="shop-menu" role="navigation" aria-label="Shop categories">
+        <div class="shop-menu-top">
+            <a class="category-button" href="./index.html#shop-panel">CLASSIC</a>
+            <a class="category-button" href="./organic.html" aria-current="page">ORGANIC</a>
+            <a class="category-button" href="./index.html#">SMALL BATCH</a>
+            <a class="category-button" href="./build-your-own.html">BUILD YOUR OWN</a>
+        </div>
+        <div class="shop-menu-bottom">
+            <a class="category-button" href="./index.html#">SETS</a>
+            <a class="category-button" href="./index.html#">SHOP ALL</a>
+        </div>
+    </div>
+<article class="category-content">
+<p class="category-eyebrow">SHOP / ORGANIC</p>
+<h1>ORGANIC</h1>
+<p>Product information has not been added to this category yet. Organic certification details are not available.</p>
+<figure class="category-illustration"><img src="./assets/webp/footer.webp" alt="Illustration of a bowl of Changsha rice noodles"><figcaption>A familiar bowl from our Changsha noodle journey.</figcaption></figure>
+<p>For the four current flavours, explore Classic and follow each bowl through the day.</p>
+<a class="category-return" href="./index.html#shop-panel">Back to Classic</a>
+</article>
+</main>
+
+<!-- Account UI preview: intentionally no form submission or persistence. -->
+<section id="account-popover" class="account-popover" popover="auto" role="dialog" aria-labelledby="account-title" aria-describedby="account-preview-note">
+    <button class="account-close" type="button" popovertarget="account-popover" popovertargetaction="hide" aria-label="Close account window">×</button>
+    <h2 id="account-title">Create an account or log in</h2>
+    <div class="account-card">
+        <input class="account-tab-input account-tab-signup" type="radio" name="account-view" id="account-signup" aria-controls="account-signup-panel">
+        <input class="account-tab-input account-tab-login" type="radio" name="account-view" id="account-login" aria-controls="account-login-panel" checked>
+        <div class="account-tabs" role="group" aria-label="Choose account form">
+            <label for="account-signup">Sign Up</label>
+            <label for="account-login">Log In</label>
+        </div>
+        <div id="account-login-panel" class="account-form account-login-panel" role="group" aria-label="Log In">
+            <label for="account-login-email">Email</label>
+            <input id="account-login-email" type="email" placeholder="Your email address" autocomplete="off" spellcheck="false" autocapitalize="none">
+            <label for="account-login-password">Password</label>
+            <input id="account-login-password" type="password" placeholder="Your password" autocomplete="off">
+            <button class="account-primary" type="button" aria-describedby="account-preview-note">Log In</button>
+        </div>
+        <div id="account-signup-panel" class="account-form account-signup-panel" role="group" aria-label="Sign Up">
+            <label for="account-signup-name">Name</label>
+            <input id="account-signup-name" type="text" placeholder="Your full name" autocomplete="off">
+            <label for="account-signup-email">Email</label>
+            <input id="account-signup-email" type="email" placeholder="Your email address" autocomplete="off" spellcheck="false" autocapitalize="none">
+            <label for="account-signup-address">Delivery Address (Optional)</label>
+            <input id="account-signup-address" type="text" placeholder="Street, house number and apartment number" autocomplete="off">
+            <label for="account-signup-password">Password</label>
+            <input id="account-signup-password" type="password" placeholder="Create a password" autocomplete="off" aria-describedby="account-preview-note">
+            <label for="account-signup-confirm">Confirm Password</label>
+            <input id="account-signup-confirm" type="password" placeholder="Re-enter your password" autocomplete="off">
+            <button class="account-primary" type="button" aria-describedby="account-preview-note">Create Account</button>
+        </div>
+        <p id="account-preview-note">Interface preview only. These buttons do not log you in or create an account. Your details are not submitted or saved by this site.</p>
+    </div>
+</section>
+</body>
+</html>
